@@ -1,0 +1,1 @@
+[Home](https://github.com/dudlakmateusz/wsei.hangman/wiki/_new)
